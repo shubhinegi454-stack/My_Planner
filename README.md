@@ -4,8 +4,13 @@ A web-based personal planner to organise your year and keep an eye on your welln
 
 ## Features
 
-- **Year view** for seeing and planning the year ahead
-- **Wellness page** for looking after yourself alongside your plans
+
+Area	What's inside
+Plan	Today, Calendar, To-Do List, Year 2027
+Grow	Vision Board, Habits, Goals
+Study and Money	Study Planner, Finance Tracker
+Wellbeing	Fitness & Wellness, Journal, Notes
+Insights	Overview dashboard, Analytics
 
 ###Overview
 <img width="1745" height="903" alt="image" src="https://github.com/user-attachments/assets/ad5b4e3e-abee-460b-a6b3-e3edf577fa18" />
@@ -13,7 +18,8 @@ A web-based personal planner to organise your year and keep an eye on your welln
 
 
 ### Vision Board
-![Uploading image.png…]()
+<img width="1232" height="840" alt="image" src="https://github.com/user-attachments/assets/c01bb125-ddea-4af4-b01c-8bdb6cf817c6" />
+
 
 
 ## Tech Stack
