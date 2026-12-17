@@ -7,10 +7,10 @@ A web-based personal planner to organise your year and keep an eye on your welln
 - **Year view** for seeing and planning the year ahead
 - **Wellness page** for looking after yourself alongside your plans
 
-## Screenshots
+#Working Project
+<img width="1745" height="903" alt="image" src="https://github.com/user-attachments/assets/ad5b4e3e-abee-460b-a6b3-e3edf577fa18" />
 
-### Year View
-![Year view](screenshots/year.png)
+
 
 ### Wellness
 ![Wellness page](screenshots/wellness.png)
