@@ -1,23 +1,64 @@
-# Project Me — 2027 life planner
+# My Planner
 
-React 18, Vite, Tailwind CSS, Framer Motion, Recharts, Lucide.
+A web-based personal planner to organise your year and keep an eye on your wellness, built with React, Vite and Tailwind CSS.
 
-## Run
-    npm install
-    npm run dev        # local development
-    npm run build      # one self-contained file in dist/index.html
+## Features
 
-## Layout
-    src/lib/         storage, themes, dates, statistics, images, timer, form fields
-    src/components/  shared cards, dialogs, rows and charts
-    src/pages/       entrance, onboarding and one file per section
+- **Year view** for seeing and planning the year ahead
+- **Wellness page** for looking after yourself alongside your plans
 
-## Data
-Saved in this browser (LocalStorage; pictures in IndexedDB). Nothing is sent to a server.
-Move between devices with Settings > Save backup file / Restore backup.
+## Screenshots
 
-## Limits
-- Reminders show only while the planner is open.
-- Built-in holidays are fixed-date ones. Add festivals that move (Holi, Diwali, Eid) as events.
-- Changing currency changes the symbol and does not convert amounts.
-- Fonts load from Google Fonts; offline, the browser's fallback fonts are used.
+### Year View
+![Year view](screenshots/year.png)
+
+### Wellness
+![Wellness page](screenshots/wellness.png)
+
+## Tech Stack
+
+- [React](https://react.dev/) for the user interface
+- [Vite](https://vite.dev/) for development and builds
+- [Tailwind CSS](https://tailwindcss.com/) for styling
+
+## Getting Started
+
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) 18 or 20+
+- npm (included with Node.js)
+
+### Installation
+
+```bash
+git clone https://github.com/shubhinegi454-stack/My_Planner.git
+cd My_Planner
+npm install
+npm run dev
+```
+
+Then open `http://localhost:5173` in your browser.
+
+### Production Build
+
+```bash
+npm run build
+```
+
+The output is generated in the `dist` folder.
+
+## Project Structure
+
+```
+My_Planner/
+├── src/            # Application source code
+│   └── pages/      # Page components
+├── index.html      # Entry HTML file
+├── package.json    # Dependencies and scripts
+└── vite.config.js  # Vite configuration
+```
+
+## Author
+
+**Mihika Negi**
+
